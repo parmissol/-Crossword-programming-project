@@ -1,0 +1,6 @@
+blue
+brown
+red
+green
+black
+white

@@ -1,0 +1,12 @@
+car
+cat
+can
+cot
+cow
+tan
+ten
+tin
+wan
+win
+won
+coin
