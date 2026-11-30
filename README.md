@@ -2,6 +2,7 @@
 
 **Course:** Artificial Intelligence
 **Instructor:** Dr. Maryam Abdolali
+
 **Submitted by:**
 - Parmis Solgi
 - Saba Gorji
